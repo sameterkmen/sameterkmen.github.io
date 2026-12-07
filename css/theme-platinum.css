@@ -1,0 +1,309 @@
+/* ==========================================================================
+   Theme 1 (Default): Mac OS 9 Platinum (1997–2000)
+   ========================================================================== */
+html[data-theme="platinum"] body {
+  background-color: #5e6e91;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 0),
+    radial-gradient(rgba(0, 0, 0, 0.1) 1px, transparent 0);
+  background-size: 4px 4px;
+  background-position: 0 0, 2px 2px;
+}
+
+/* Menu Bar */
+html[data-theme="platinum"] #menubar {
+  background: #dddddd;
+  border-bottom: 1px solid #000;
+  box-shadow: inset 0 1px 0 #ffffff, inset 0 -1px 0 #999999, 0 2px 0 rgba(0, 0, 0, 0.18);
+}
+
+html[data-theme="platinum"] .menu-item-wrap.is-open .menu-trigger,
+html[data-theme="platinum"] .menu-trigger:hover {
+  background: #333399;
+  color: #ffffff;
+}
+
+html[data-theme="platinum"] .menu-dropdown {
+  background: #dddddd;
+  border: 1px solid #000;
+  box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #888, 2px 2px 0 rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="platinum"] .menu-action:hover {
+  background: #333399;
+  color: #ffffff;
+}
+
+html[data-theme="platinum"] .menubar-pill-btn {
+  background: #dddddd;
+  color: #111;
+  border: 1px solid #000;
+  box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #888;
+}
+
+html[data-theme="platinum"] .menubar-pill-btn:hover {
+  background: #d0d0d0;
+}
+
+html[data-theme="platinum"] .menubar-pill-btn.is-active {
+  background: #333399;
+  color: #fff;
+  box-shadow: inset 1px 1px 0 #1f1f66;
+}
+
+/* Desktop Icons */
+html[data-theme="platinum"] .desktop-icon:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+html[data-theme="platinum"] .desktop-icon.is-selected .desktop-icon-label {
+  background: #333399;
+  color: #ffffff;
+  text-shadow: none;
+}
+
+/* Windows */
+html[data-theme="platinum"] .mac-window,
+html[data-theme="platinum"] .scroll-section-window {
+  background: #dddddd;
+  border: 1px solid #000000;
+  padding: 4px;
+  box-shadow:
+    inset 1px 1px 0 #ffffff,
+    inset -1px -1px 0 #888888,
+    3px 3px 0 rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="platinum"] .win-titlebar {
+  background: #e3e3e3;
+  color: #666666;
+  height: 22px;
+  margin-bottom: 4px;
+  border: 1px solid #999999;
+}
+
+html[data-theme="platinum"] .mac-window.is-active .win-titlebar,
+html[data-theme="platinum"] .scroll-section-window .win-titlebar,
+html[data-theme="platinum"] .modal-backdrop .win-titlebar {
+  color: #000000;
+  border: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    #dddddd 0px,
+    #dddddd 1px,
+    #929292 1px,
+    #929292 2px
+  );
+  border-top: 1px solid #ffffff;
+  border-bottom: 1px solid #666666;
+}
+
+html[data-theme="platinum"] .win-title-text {
+  background: #dddddd;
+  padding: 0 10px;
+}
+
+html[data-theme="platinum"] .mac-window:not(.is-active) .win-title-text {
+  background: #e3e3e3;
+}
+
+/* Platinum Window Controls (Close / Zoom / WindowShade) */
+html[data-theme="platinum"] .win-btn {
+  width: 13px;
+  height: 13px;
+  background: #dddddd;
+  border: 1px solid #000;
+  box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #777;
+  color: transparent;
+  position: relative;
+}
+
+html[data-theme="platinum"] .mac-window:not(.is-active) .win-btn {
+  opacity: 0.45;
+}
+
+html[data-theme="platinum"] .win-btn:active {
+  background: #999;
+  box-shadow: inset 1px 1px 0 #555;
+}
+
+html[data-theme="platinum"] .win-btn[data-action="zoom"]::after {
+  content: "";
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  width: 6px;
+  height: 6px;
+  border-right: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+html[data-theme="platinum"] .win-btn[data-action="minimize"]::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  top: 4px;
+  height: 3px;
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+html[data-theme="platinum"] .win-body {
+  background: #f4f4f4;
+  border: 1px solid #777777;
+  box-shadow: inset 1px 1px 0 #ffffff;
+}
+
+html[data-theme="platinum"] .win-statusbar {
+  background: #dddddd;
+  border-top: 1px solid #999;
+  margin-top: 4px;
+  color: #222;
+}
+
+html[data-theme="platinum"] .win-resize-handle.is-se {
+  bottom: 4px;
+  right: 4px;
+  width: 15px;
+  height: 15px;
+  background-color: #dddddd;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent 0px,
+    transparent 2px,
+    #888888 2px,
+    #888888 3px,
+    #ffffff 3px,
+    #ffffff 4px
+  );
+  border-top: 1px solid #999999;
+  border-left: 1px solid #999999;
+}
+
+@media (max-width: 780px) {
+  html[data-theme="platinum"] .scroll-section-window {
+    box-shadow:
+      inset 1px 1px 0 #ffffff,
+      inset -1px -1px 0 #888888,
+      2px 2px 0 rgba(0, 0, 0, 0.35);
+  }
+}
+
+/* Surfaces & Cards */
+html[data-theme="platinum"] .hero-banner,
+html[data-theme="platinum"] .panel-card,
+html[data-theme="platinum"] .exp-card,
+html[data-theme="platinum"] .project-card,
+html[data-theme="platinum"] .stat-chip,
+html[data-theme="platinum"] .category-intro-card,
+html[data-theme="platinum"] .contact-item-card {
+  background: #ffffff;
+  border: 1px solid #777777;
+  box-shadow: inset 1px 1px 0 #fff, 1px 1px 0 #c8c8c8;
+}
+
+html[data-theme="platinum"] .finder-sidebar {
+  background: #eaeaea;
+  border-right: 1px solid #888888;
+}
+
+html[data-theme="platinum"] .finder-cat-btn.is-active {
+  background: #333399;
+  color: #ffffff;
+}
+
+html[data-theme="platinum"] .finder-cat-btn.is-active .finder-cat-count {
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+}
+
+html[data-theme="platinum"] .finder-toolbar {
+  background: #dddddd;
+  border-bottom: 1px solid #888888;
+}
+
+html[data-theme="platinum"] .finder-input {
+  background: #ffffff;
+  border: 1px solid #444;
+  box-shadow: inset 1px 1px 0 #bbb;
+}
+
+/* Platinum 3D Buttons */
+html[data-theme="platinum"] .mac-btn {
+  background: #dddddd;
+  color: #000000;
+  border: 1px solid #000000;
+  border-radius: 3px;
+  box-shadow: inset 1px 1px 0 #ffffff, inset -1px -1px 0 #888888;
+}
+
+html[data-theme="platinum"] .mac-btn:hover {
+  background: #d0d0d0;
+}
+
+html[data-theme="platinum"] .mac-btn:active {
+  background: #9e9e9e;
+  color: #fff;
+  box-shadow: inset 1px 1px 0 #444;
+}
+
+html[data-theme="platinum"] .mac-btn.is-primary {
+  box-shadow:
+    inset 1px 1px 0 #ffffff,
+    inset -1px -1px 0 #888888,
+    0 0 0 2px #dddddd,
+    0 0 0 3px #000000;
+}
+
+html[data-theme="platinum"] .mac-btn.is-selected {
+  background: #333399;
+  color: #ffffff;
+  box-shadow: inset 1px 1px 0 #1c1c66;
+}
+
+/* Lightbox / Filmstrip */
+html[data-theme="platinum"] .lightbox-toolbar,
+html[data-theme="platinum"] .lightbox-meta-bar,
+html[data-theme="platinum"] .lightbox-filmstrip {
+  background: #dddddd;
+  border-top: 1px solid #888;
+}
+
+/* Classic OS 9 Control Strip at Bottom Left */
+html[data-theme="platinum"] #platinum-strip {
+  position: fixed;
+  left: 0;
+  bottom: 12px;
+  z-index: 8500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #dddddd;
+  border: 1px solid #000;
+  border-left: none;
+  padding: 4px 10px 4px 8px;
+  box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #888, 2px 2px 0 rgba(0, 0, 0, 0.4);
+  font-size: 11px;
+}
+
+html[data-theme="platinum"] body.scroll-mode #platinum-strip {
+  display: none;
+}
+
+/* Platinum Scrollbars (Webkit/Chromium/Edge) */
+html[data-theme="platinum"] ::-webkit-scrollbar {
+  width: 14px;
+  height: 14px;
+}
+
+html[data-theme="platinum"] ::-webkit-scrollbar-track {
+  background: #d8d8d8;
+  border-left: 1px solid #888;
+}
+
+html[data-theme="platinum"] ::-webkit-scrollbar-thumb {
+  background: #b6c2e2;
+  border: 1px solid #333;
+  box-shadow: inset 1px 1px 0 #eef3ff, inset -1px -1px 0 #7080a8;
+}

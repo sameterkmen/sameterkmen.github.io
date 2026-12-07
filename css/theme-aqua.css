@@ -1,0 +1,332 @@
+/* ==========================================================================
+   Theme 2: Early Mac OS X Aqua (2001–2004)
+   ========================================================================== */
+html[data-theme="aqua"] body {
+  background-color: #1f5ea8;
+  background-image:
+    radial-gradient(ellipse at 20% 25%, rgba(132, 214, 255, 0.72) 0%, transparent 55%),
+    radial-gradient(ellipse at 82% 18%, rgba(86, 178, 255, 0.55) 0%, transparent 50%),
+    radial-gradient(ellipse at 55% 85%, rgba(13, 62, 140, 0.85) 0%, transparent 60%),
+    linear-gradient(155deg, #2b7bc6 0%, #15539e 48%, #0e3875 100%);
+  background-attachment: fixed;
+}
+
+/* Translucent Pinstripe Menu Bar */
+html[data-theme="aqua"] #menubar {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.94) 0px,
+    rgba(255, 255, 255, 0.94) 2px,
+    rgba(232, 236, 242, 0.94) 2px,
+    rgba(232, 236, 242, 0.94) 4px
+  );
+  border-bottom: 1px solid rgba(0, 0, 0, 0.28);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.24);
+  backdrop-filter: blur(8px);
+}
+
+html[data-theme="aqua"] .menu-item-wrap.is-open .menu-trigger,
+html[data-theme="aqua"] .menu-trigger:hover {
+  background: linear-gradient(to bottom, #4b95f7, #1c62d8);
+  color: #ffffff;
+  border-radius: 4px;
+}
+
+html[data-theme="aqua"] .menu-dropdown {
+  background: rgba(252, 253, 255, 0.96);
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+html[data-theme="aqua"] .menu-action:hover {
+  background: linear-gradient(to bottom, #4b95f7, #1c62d8);
+  color: #ffffff;
+}
+
+html[data-theme="aqua"] .menubar-pill-btn {
+  background: linear-gradient(to bottom, #ffffff, #dcdcdc);
+  border: 1px solid #9a9a9a;
+  border-radius: 999px;
+  color: #111;
+  box-shadow: inset 0 1px 0 #fff;
+}
+
+html[data-theme="aqua"] .menubar-pill-btn.is-active {
+  background: linear-gradient(to bottom, #73b6ff 0%, #2a78e4 55%, #1759bd 100%);
+  border-color: #16489c;
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+/* Desktop Icons */
+html[data-theme="aqua"] .desktop-icon:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+html[data-theme="aqua"] .desktop-icon.is-selected .desktop-icon-label {
+  background: #236ce0;
+  color: #ffffff;
+  border-radius: 999px;
+  text-shadow: none;
+}
+
+/* Aqua Windows with Traffic Lights & Pinstripes */
+html[data-theme="aqua"] .mac-window,
+html[data-theme="aqua"] .scroll-section-window {
+  background: repeating-linear-gradient(
+    to bottom,
+    #f9f9fb 0px,
+    #f9f9fb 2px,
+    #eff1f6 2px,
+    #eff1f6 4px
+  );
+  border: 1px solid rgba(0, 0, 0, 0.34);
+  border-radius: 10px 10px 4px 4px;
+  overflow: hidden;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+html[data-theme="aqua"] .mac-window:not(.is-active) {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+  opacity: 0.96;
+}
+
+html[data-theme="aqua"] .win-titlebar {
+  height: 27px;
+  background: linear-gradient(to bottom, #f4f5f7 0%, #dfe2e8 50%, #cfd3db 100%);
+  border-bottom: 1px solid #a9aeb8;
+  box-shadow: inset 0 1px 0 #ffffff;
+}
+
+html[data-theme="aqua"] .mac-window:not(.is-active) .win-titlebar {
+  background: linear-gradient(to bottom, #f6f6f7, #e6e7ea);
+  color: #666;
+}
+
+html[data-theme="aqua"] .win-title-text {
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+/* Traffic Light Buttons */
+html[data-theme="aqua"] .win-controls-right {
+  display: none;
+}
+
+html[data-theme="aqua"] .win-controls-left {
+  gap: 7px;
+}
+
+html[data-theme="aqua"] .win-btn {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.36);
+  font-size: 9px;
+  font-weight: 900;
+  line-height: 1;
+  color: transparent;
+  box-shadow: inset 0 2px 2px rgba(255, 255, 255, 0.72), 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+html[data-theme="aqua"] .win-btn[data-action="close"] {
+  background: radial-gradient(circle at 35% 30%, #ff9b93, #e6392c 70%, #b52016 100%);
+}
+
+html[data-theme="aqua"] .win-btn[data-action="minimize"] {
+  background: radial-gradient(circle at 35% 30%, #ffe694, #f5b418 70%, #bd8200 100%);
+}
+
+html[data-theme="aqua"] .win-btn[data-action="zoom"] {
+  background: radial-gradient(circle at 35% 30%, #a5f39e, #2dc43c 70%, #198d24 100%);
+}
+
+html[data-theme="aqua"] .win-controls-left:hover .win-btn {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+html[data-theme="aqua"] .mac-window:not(.is-active) .win-btn {
+  background: radial-gradient(circle at 35% 30%, #e7e7e7, #c2c2c2);
+  border-color: #9e9e9e;
+}
+
+html[data-theme="aqua"] .win-statusbar {
+  background: linear-gradient(to bottom, #e8eaef, #d5d9e1);
+  border-top: 1px solid #aeb4bf;
+  color: #333;
+}
+
+html[data-theme="aqua"] .win-resize-handle.is-se {
+  bottom: 3px;
+  right: 3px;
+  width: 15px;
+  height: 15px;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent 0px,
+    transparent 2px,
+    rgba(95, 104, 120, 0.55) 2px,
+    rgba(95, 104, 120, 0.55) 3px,
+    rgba(255, 255, 255, 0.85) 3px,
+    rgba(255, 255, 255, 0.85) 4px
+  );
+}
+
+/* Surfaces & Cards */
+html[data-theme="aqua"] .hero-banner,
+html[data-theme="aqua"] .panel-card,
+html[data-theme="aqua"] .exp-card,
+html[data-theme="aqua"] .project-card,
+html[data-theme="aqua"] .stat-chip,
+html[data-theme="aqua"] .category-intro-card,
+html[data-theme="aqua"] .contact-item-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #c2c8d4;
+  border-radius: 7px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+html[data-theme="aqua"] .finder-sidebar {
+  background: #e9eef7;
+  border-right: 1px solid #bec7d6;
+}
+
+html[data-theme="aqua"] .finder-cat-btn.is-active {
+  background: linear-gradient(to bottom, #4b95f7, #1c62d8);
+  color: #ffffff;
+  border-radius: 5px;
+}
+
+html[data-theme="aqua"] .finder-cat-btn.is-active .finder-cat-count {
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+}
+
+html[data-theme="aqua"] .finder-toolbar {
+  background: linear-gradient(to bottom, #e2e4e8, #c7cbd3);
+  border-bottom: 1px solid #9da3ae;
+}
+
+html[data-theme="aqua"] .finder-input {
+  background: #ffffff;
+  border: 1px solid #98a2b3;
+  border-radius: 999px;
+  padding: 4px 11px;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.14);
+}
+
+/* Glossy Aqua Gel Buttons */
+html[data-theme="aqua"] .mac-btn {
+  background: linear-gradient(to bottom, #ffffff 0%, #eaecef 52%, #d8dce3 100%);
+  color: #1a1a1a;
+  border: 1px solid #969ca8;
+  border-radius: 999px;
+  box-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+html[data-theme="aqua"] .mac-btn:hover {
+  filter: brightness(0.97);
+}
+
+html[data-theme="aqua"] .mac-btn.is-primary,
+html[data-theme="aqua"] .mac-btn.is-selected {
+  background: linear-gradient(to bottom, #84c5ff 0%, #3d91f7 48%, #1665d8 52%, #2980f2 100%);
+  color: #ffffff;
+  border-color: #164f9e;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.3);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72), 0 1px 3px rgba(17, 74, 158, 0.35);
+}
+
+/* Lightbox / Filmstrip */
+html[data-theme="aqua"] .lightbox-toolbar,
+html[data-theme="aqua"] .lightbox-meta-bar,
+html[data-theme="aqua"] .lightbox-filmstrip {
+  background: linear-gradient(to bottom, #eceef2, #dce0e7);
+  border-top: 1px solid #b8bec9;
+}
+
+/* Bottom Glass Aqua Dock */
+html[data-theme="aqua"] #aqua-dock {
+  position: fixed;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 8600;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 6px 12px 8px;
+  background: rgba(255, 255, 255, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+}
+
+html[data-theme="aqua"] body.scroll-mode #aqua-dock {
+  display: none;
+}
+
+.dock-item {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  padding: 4px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.16s cubic-bezier(0.2, 0.9, 0.3, 1.3);
+}
+
+.dock-item:hover {
+  transform: translateY(-7px) scale(1.22);
+}
+
+.dock-item-tooltip {
+  position: absolute;
+  bottom: 56px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(20, 26, 38, 0.88);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 5px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.12s ease;
+}
+
+.dock-item:hover .dock-item-tooltip {
+  opacity: 1;
+}
+
+.dock-dot {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-bottom: 5px solid rgba(10, 20, 40, 0.82);
+  opacity: 0;
+}
+
+.dock-item.is-open .dock-dot {
+  opacity: 1;
+}
+
+.dock-divider {
+  width: 1px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.55);
+  margin: 0 2px;
+}

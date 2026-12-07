@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'self';" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Samet Erkmen — Sayfa Bulunamadı / Page Not Found</title>
+  <meta http-equiv="refresh" content="3;url=./index.html" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #5f6f91;
+      font-family: "Geneva", "Segoe UI", Tahoma, Arial, sans-serif;
+      color: #111;
+      padding: 20px;
+    }
+    .dialog {
+      width: 100%;
+      max-width: 440px;
+      background: #dddddd;
+      border: 1px solid #000;
+      box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #888, 3px 3px 0 rgba(0, 0, 0, 0.45);
+      padding: 4px;
+    }
+    .titlebar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 22px;
+      background: repeating-linear-gradient(
+        to bottom,
+        #dddddd 0px, #dddddd 1px,
+        #999999 1px, #999999 2px
+      );
+      border-bottom: 1px solid #000;
+      margin-bottom: 10px;
+    }
+    .titlebar span {
+      background: #dddddd;
+      padding: 0 10px;
+      font-weight: 700;
+      font-size: 12px;
+    }
+    .content {
+      background: #eeeeee;
+      border: 1px solid #888;
+      box-shadow: inset 1px 1px 0 #fff;
+      padding: 18px;
+      text-align: center;
+    }
+    .icon {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: 15px;
+      margin: 0 0 8px;
+    }
+    p {
+      font-size: 13px;
+      line-height: 1.5;
+      margin: 0 0 16px;
+      color: #333;
+    }
+    .btn {
+      display: inline-block;
+      padding: 6px 18px;
+      background: #dddddd;
+      color: #000;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid #000;
+      box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #777, 0 0 0 2px #dddddd, 0 0 0 3px #000;
+    }
+    .btn:hover {
+      background: #cfcfcf;
+    }
+  </style>
+</head>
+<body>
+  <div class="dialog" role="main">
+    <div class="titlebar"><span>Finder — 404</span></div>
+    <div class="content">
+      <div class="icon" aria-hidden="true">&#128190;</div>
+      <h1>Dosya bulunamadı / Item not found</h1>
+      <p>
+        Aradığınız sayfa taşınmış olabilir. Portföy ana masaüstüne yönlendiriliyorsunuz…<br />
+        Redirecting you back to Samet Erkmen's portfolio desktop…
+      </p>
+      <a class="btn" href="./index.html">Masaüstüne Dön / Return to Desktop</a>
+    </div>
+  </div>
+</body>
+</html>
