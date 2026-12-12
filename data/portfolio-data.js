@@ -810,29 +810,6 @@ window.PORTFOLIO_DATA = {
 
     // ======================== 01. PART ========================
     {
-      id: "part-medallion",
-      category: "part",
-      featured: false,
-      title: {
-        tr: "Karayip Korsanları Madalyonu (Detaylı Kabartma)",
-        en: "Pirates Medallion (Intricate Relief Modeling)"
-      },
-      subtitle: {
-        tr: "Karmaşık yüzey kabartmaları ve simetrik desenlerin CATIA V5 ile katı modellenmesi",
-        en: "Complex surface relief detailing and radial motif modeling in CATIA V5"
-      },
-      tools: ["CATIA V5", "Part Design"],
-      tags: [],
-      cover: "./assets/media/part/part-11-medallion.png",
-      media: [
-        {
-          type: "image",
-          src: "./assets/media/part/part-11-medallion.png",
-          label: { tr: "Part 11 — Karayip Korsanları Madalyonu", en: "Part 11 — Relief Medallion" }
-        }
-      ]
-    },
-    {
       id: "part-series",
       category: "part",
       featured: false,
@@ -1114,37 +1091,6 @@ window.PORTFOLIO_DATA = {
           leftSrc: "./assets/media/3d-printer/isimlik-cad-1.png",
           rightLabel: { tr: "Bitmiş Baskı", en: "Finished Print" },
           rightSrc: "./assets/media/3d-printer/isimlik-printed-1.jpeg"
-        }
-      ]
-    },
-    {
-      id: "kolye-3d",
-      category: "3d-printer",
-      featured: false,
-      title: {
-        tr: "Özel Kolye Tasarımı & Boyalı 3D Baskı",
-        en: "Custom Pendant Design & Painted 3D Print"
-      },
-      subtitle: {
-        tr: "İnce detay toleranslı takı modellemesi ve yüzey son işlem / boyama uygulaması",
-        en: "Fine-detail jewelry modeling with post-processing and custom paint finish"
-      },
-      tools: ["CATIA V5", "Creality Print", "Yüzey Son İşlem"],
-      tags: ["compare"],
-      cover: "./assets/media/3d-printer/kolye-printed.jpeg",
-      media: [
-        { type: "image", src: "./assets/media/3d-printer/kolye-printed.jpeg", label: { tr: "Boyanmış Bitmiş Baskı", en: "Painted Finished Print" } },
-        { type: "image", src: "./assets/media/3d-printer/kolye-cad-1.png", label: { tr: "CAD Görünümü 1", en: "CAD View 1" } },
-        { type: "image", src: "./assets/media/3d-printer/kolye-cad-2.png", label: { tr: "CAD Görünümü 2", en: "CAD View 2" } },
-        { type: "image", src: "./assets/media/3d-printer/kolye-cad-3.png", label: { tr: "CAD Görünümü 3", en: "CAD View 3" } }
-      ],
-      comparisons: [
-        {
-          title: { tr: "Kolye: CATIA CAD vs. Boyanmış 3D Baskı", en: "Pendant: CATIA CAD vs. Painted 3D Print" },
-          leftLabel: { tr: "CATIA CAD", en: "CATIA CAD" },
-          leftSrc: "./assets/media/3d-printer/kolye-cad-1.png",
-          rightLabel: { tr: "Boyanmış Baskı", en: "Painted Print" },
-          rightSrc: "./assets/media/3d-printer/kolye-printed.jpeg"
         }
       ]
     },
